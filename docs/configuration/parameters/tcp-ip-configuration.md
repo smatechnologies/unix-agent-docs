@@ -134,7 +134,7 @@ Set this parameter to `1` only when both of the following are true:
 
 :::caution
 
-When this parameter is set to `1`, the agent's private key is available to the file transfer process, which runs as the job's user. Enable this setting only if every user permitted to run file transfer jobs on this agent can be trusted with the agent's private key.
+When this parameter is set to `1`, any user that file transfer jobs run as can read the agent's private key. Anyone with the key can impersonate this agent in TLS connections, including connections to OpCon and to other agents. Enable this setting only if every user that file transfer jobs run as, and anyone who can log in as those users, can be trusted with the agent's private key.
 
 :::
 
